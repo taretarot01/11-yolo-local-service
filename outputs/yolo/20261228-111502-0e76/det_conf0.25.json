@@ -1,0 +1,71 @@
+{
+  "model": "yolo26n.pt",
+  "conf": 0.25,
+  "imgsz": 640,
+  "image_size_wh": [
+    810,
+    1080
+  ],
+  "detections": [
+    {
+      "index": 0,
+      "class_id": 5,
+      "class_name": "bus",
+      "score": 0.8806,
+      "box_xyxy": [
+        0.0,
+        230.48,
+        803.2,
+        750.7
+      ]
+    },
+    {
+      "index": 1,
+      "class_id": 0,
+      "class_name": "person",
+      "score": 0.872,
+      "box_xyxy": [
+        48.61,
+        397.7,
+        240.34,
+        902.41
+      ]
+    },
+    {
+      "index": 2,
+      "class_id": 0,
+      "class_name": "person",
+      "score": 0.8608,
+      "box_xyxy": [
+        222.94,
+        404.82,
+        345.47,
+        861.02
+      ]
+    },
+    {
+      "index": 3,
+      "class_id": 0,
+      "class_name": "person",
+      "score": 0.8462,
+      "box_xyxy": [
+        669.64,
+        394.48,
+        809.87,
+        879.44
+      ]
+    },
+    {
+      "index": 4,
+      "class_id": 0,
+      "class_name": "person",
+      "score": 0.6562,
+      "box_xyxy": [
+        0.21,
+        552.96,
+        59.73,
+        871.27
+      ]
+    }
+  ]
+}

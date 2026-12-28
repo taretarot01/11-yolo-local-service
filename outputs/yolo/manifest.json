@@ -1,0 +1,85 @@
+{
+  "run_id": "20261228-111502-0e76",
+  "created": "2026-12-28T11:15:03",
+  "input": {
+    "original_name": "bus.jpg",
+    "saved_as": "20261228-111502-0e76/input.jpg",
+    "size_wh": [
+      810,
+      1080
+    ]
+  },
+  "models": {
+    "det": {
+      "file": "yolo26n.pt",
+      "path": "models/yolo26n.pt"
+    },
+    "seg": {
+      "file": "yolo26n-seg.pt",
+      "path": "models/yolo26n-seg.pt"
+    }
+  },
+  "packages": {
+    "ultralytics": "8.4.263",
+    "torch": "2.16.0+cpu",
+    "opencv": "5.1.0",
+    "numpy": "2.5.5",
+    "python": "3.15.2"
+  },
+  "execution": {
+    "host": "DESKTOP-H7O1E3P",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "served_at": "http://127.0.0.1:5000/",
+    "cwd": "C:\\Users\\USER\\aiffel\\11-YOLO",
+    "output_dir": "C:\\Users\\USER\\aiffel\\11-YOLO\\outputs\\yolo\\20261228-111502-0e76"
+  },
+  "settings": {
+    "imgsz": 640,
+    "device": "cpu",
+    "confs": [
+      0.25,
+      0.5
+    ]
+  },
+  "results": [
+    {
+      "tag": "det_conf0.25",
+      "model": "yolo26n.pt",
+      "conf": 0.25,
+      "count": 5,
+      "image": "20261228-111502-0e76/det_conf0.25.jpg",
+      "json": "20261228-111502-0e76/det_conf0.25.json"
+    },
+    {
+      "tag": "det_conf0.50",
+      "model": "yolo26n.pt",
+      "conf": 0.5,
+      "count": 5,
+      "image": "20261228-111502-0e76/det_conf0.50.jpg",
+      "json": "20261228-111502-0e76/det_conf0.50.json"
+    },
+    {
+      "tag": "seg_conf0.25",
+      "model": "yolo26n-seg.pt",
+      "conf": 0.25,
+      "count": 5,
+      "image": "20261228-111502-0e76/seg_conf0.25.jpg",
+      "json": "20261228-111502-0e76/seg_conf0.25.json"
+    },
+    {
+      "tag": "seg_conf0.50",
+      "model": "yolo26n-seg.pt",
+      "conf": 0.5,
+      "count": 5,
+      "image": "20261228-111502-0e76/seg_conf0.50.jpg",
+      "json": "20261228-111502-0e76/seg_conf0.50.json"
+    }
+  ],
+  "history": [
+    {
+      "run_id": "20261228-111502-0e76",
+      "input": "bus.jpg",
+      "created": "2026-12-28T11:15:03"
+    }
+  ]
+}

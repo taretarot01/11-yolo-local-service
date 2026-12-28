@@ -1,0 +1,81 @@
+{
+  "model": "yolo26n-seg.pt",
+  "conf": 0.5,
+  "imgsz": 640,
+  "image_size_wh": [
+    810,
+    1080
+  ],
+  "detections": [
+    {
+      "index": 0,
+      "class_id": 0,
+      "class_name": "person",
+      "score": 0.877,
+      "box_xyxy": [
+        52.76,
+        396.72,
+        243.36,
+        905.9
+      ],
+      "mask_file": "seg_conf0.50_masks/000_person.png",
+      "mask_area_px": 49345
+    },
+    {
+      "index": 1,
+      "class_id": 0,
+      "class_name": "person",
+      "score": 0.8632,
+      "box_xyxy": [
+        669.24,
+        396.25,
+        809.9,
+        880.35
+      ],
+      "mask_file": "seg_conf0.50_masks/001_person.png",
+      "mask_area_px": 21311
+    },
+    {
+      "index": 2,
+      "class_id": 5,
+      "class_name": "bus",
+      "score": 0.8555,
+      "box_xyxy": [
+        4.84,
+        228.51,
+        806.58,
+        740.17
+      ],
+      "mask_file": "seg_conf0.50_masks/002_bus.png",
+      "mask_area_px": 255686
+    },
+    {
+      "index": 3,
+      "class_id": 0,
+      "class_name": "person",
+      "score": 0.8106,
+      "box_xyxy": [
+        221.1,
+        405.38,
+        344.5,
+        859.39
+      ],
+      "mask_file": "seg_conf0.50_masks/003_person.png",
+      "mask_area_px": 33470
+    },
+    {
+      "index": 4,
+      "class_id": 0,
+      "class_name": "person",
+      "score": 0.6484,
+      "box_xyxy": [
+        0.54,
+        550.44,
+        74.15,
+        872.17
+      ],
+      "mask_file": "seg_conf0.50_masks/004_person.png",
+      "mask_area_px": 11102
+    }
+  ]
+}

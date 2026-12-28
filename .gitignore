@@ -1,0 +1,8 @@
+﻿.venv/
+__pycache__/
+*.pt
+*.log
+*.err
+uploads/
+# 사용자가 직접 올린 개인 이미지의 실행 결과는 공개하지 않음
+outputs/yolo/20261228-111113-3122/
